@@ -70,7 +70,7 @@ class _Vector(ABC):
         )
 
     def __mul__(self, other: ScalarLike) -> Self | NotImplementedType:
-        if isinstance(other, ScalarLike):
+        if isinstance(other, ScalarLike):  # type: ignore
             return self._mul_impl(other)
 
         return NotImplemented
@@ -94,7 +94,7 @@ class _Vector(ABC):
         )
 
     def __truediv__(self, other: ScalarLike) -> Self | NotImplementedType:
-        if isinstance(other, ScalarLike):
+        if isinstance(other, ScalarLike):  # type: ignore
             return self._div_impl(other)
 
         return NotImplemented
